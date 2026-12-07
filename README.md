@@ -57,6 +57,7 @@ A curated, practical reference of web-based AI video translators, open-source sp
 - **[BBC Subtitle Guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/)** — Authoritative editorial reference on line breaks, reading speed, speaker changes, and sound descriptions.
 - **[SRT vs. VTT vs. ASS Format Guide](https://aivideotranslator.io/srt-vs-vtt-vs-ass-subtitles)** — Side-by-side guide on when to use `.srt`, `.vtt`, or burned-in `.ass` MP4 captions.
 - **[How to Translate an SRT File Online Without Breaking Timestamps](https://aivideotranslator.io/how-to-translate-srt-file-online)** — Practical guide to preserving UTF-8 encoding, cue indexes, and reading speed when localizing YouTube/Premiere captions.
+- **[One missing SRT separator can look like a markup error](https://kit.chcbz.net/caption-preflight/srt-upload-troubleshooting.html#srt-separator-parser-readback)** — Two downloadable UTF-8/CRLF fixtures differ by one blank line. A pinned parser reports a markup error on one and reads two cues on the other.
 
 ---
 

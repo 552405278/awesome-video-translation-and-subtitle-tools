@@ -46,6 +46,7 @@ A curated, practical reference of web-based AI video translators, open-source sp
 - **[Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit)** — Feature-rich open-source editor for creating, syncing, translating, and fixing `.srt`, `.vtt`, and `.ass` files.
 - **[Aegisub](https://github.com/arch1t3cht/Aegisub)** — Industry-standard desktop editor for advanced `.ass` (Advanced SubStation Alpha) typesetting, karaoke timing, and styling.
 - **[Subtitle Composer](https://github.com/KDE/subtitlecomposer)** — Open-source text-based subtitle editor supporting waveform timeline sync and dual-subtitle editing.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Use the built-in VideoStudio specialist to turn supplied footage into a captioned edit or a localized cut with timed SRT subtitles and revised narration. Orkas is an MIT-licensed, local-first desktop app with supported model-provider options.
 
 ---
 
